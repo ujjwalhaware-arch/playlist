@@ -40,7 +40,13 @@ export const WANDERLUST_TRACKS: Track[] = [
   { id: 115, title: "Zindagi Kuch Toh Bata", artist: "Jubin Nautiyal, Pritam", film: "Bajrangi Bhaijaan", year: 2015, duration: "4:23", videoId: "jwrCYAIdkeM", fallbackVideoIds: ["JkNGajVY5ek", "ITyHqStTDeg"], mood: "Wanderlust" },
   { id: 116, title: "Aa Chal Ke Tujhe", artist: "Kishore Kumar", film: "Door Gagan Ki Chhaon Mein", year: 1964, duration: "4:38", videoId: "Y_8VmzWOsgs", fallbackVideoIds: ["Tf5rQ8t5ngU", "pPPgRID3198"], mood: "Wanderlust" },
   { id: 117, title: "Khol De Baahein", artist: "Monali Thakur", film: "Meri Pyaari Bindu", year: 2017, duration: "3:10", videoId: "aGKWjgWaIX4", fallbackVideoIds: ["icNldQfojaw", "Zr_enRRcyuw"], mood: "Wanderlust" },
-  { id: 118, title: "500 Miles", artist: "Peter, Paul and Mary", year: 1962, duration: "2:49", videoId: "UJmbn1sQw2A", fallbackVideoIds: ["1ya-SEOWe94", "k9VgdDNLlu8", "5S3hw0GZBbQ", "HAZJAzCshN4"], mood: "Wanderlust" }
+  { id: 118, title: "500 Miles", artist: "Peter, Paul and Mary", year: 1962, duration: "2:49", videoId: "UJmbn1sQw2A", fallbackVideoIds: ["1ya-SEOWe94", "k9VgdDNLlu8", "5S3hw0GZBbQ", "HAZJAzCshN4"], mood: "Wanderlust" },
+  { id: 119, title: "Khaabon Ke Parinday", artist: "Alyssa Mendonsa, Mohit Chauhan", film: "Zindagi Na Milegi Dobara", year: 2011, duration: "4:12", videoId: "cscdqZUdgCk", mood: "Wanderlust" },
+  { id: 120, title: "Dil Dhadakne Do", artist: "Joi Barua, Shankar Mahadevan, Suraj Jagan", film: "Zindagi Na Milegi Dobara", year: 2011, duration: "3:51", videoId: "PyTaSNvflM0", mood: "Wanderlust" },
+  { id: 121, title: "Senorita", artist: "Farhan Akhtar, Hrithik Roshan, Abhay Deol, Maria del Mar Fernandez", film: "Zindagi Na Milegi Dobara", year: 2011, duration: "3:51", videoId: "v4a8t4y4b7Y", mood: "Wanderlust" },
+  { id: 122, title: "Sooraj Ki Baahon Mein", artist: "Dominique Cerejo, Clinton Cerejo, Loy Mendonsa", film: "Zindagi Na Milegi Dobara", year: 2011, duration: "3:25", videoId: "7Qc2Q7K0W8s", mood: "Wanderlust" },
+  { id: 123, title: "Ik Junoon (Paint It Red)", artist: "Vishal Dadlani, Shankar Mahadevan, Ehsaan Noorani, Alyssa Mendonsa, Gulraj Singh", film: "Zindagi Na Milegi Dobara", year: 2011, duration: "4:59", videoId: "tK9qN7X7v8A", mood: "Wanderlust" },
+  { id: 124, title: "Der Lagi Lekin", artist: "Shankar Mahadevan", film: "Zindagi Na Milegi Dobara", year: 2011, duration: "5:57", videoId: "b5pxCwiLl5w", mood: "Wanderlust" }
 ];
 
 // ----------------------------------------------------
